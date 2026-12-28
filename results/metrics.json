@@ -1,0 +1,202 @@
+{
+  "articles": {
+    "1973_oil_crisis": "fit",
+    "Amazon_rainforest": "fit",
+    "Black_Death": "fit",
+    "Civil_disobedience": "tune",
+    "Computational_complexity_theory": "tune",
+    "Construction": "tune",
+    "Ctenophora": "fit",
+    "Economic_inequality": "fit",
+    "European_Union_law": "test",
+    "Force": "test",
+    "French_and_Indian_War": "fit",
+    "Fresno,_California": "fit",
+    "Geology": "fit",
+    "Harvard_University": "tune",
+    "Huguenot": "tune",
+    "Immune_system": "test",
+    "Imperialism": "fit",
+    "Intergovernmental_Panel_on_Climate_Change": "test",
+    "Islamism": "test",
+    "Jacksonville,_Florida": "fit",
+    "Normans": "test",
+    "Oxygen": "tune",
+    "Packet_switching": "fit",
+    "Pharmacy": "tune",
+    "Prime_number": "fit",
+    "Private_school": "fit",
+    "Rhine": "test",
+    "Scottish_Parliament": "fit",
+    "Sky_(United_Kingdom)": "fit",
+    "Southern_California": "test",
+    "Steam_engine": "tune",
+    "University_of_Chicago": "test",
+    "Victoria_(Australia)": "fit",
+    "Warsaw": "fit",
+    "Yuan_dynasty": "test"
+  },
+  "by_article": {
+    "European_Union_law": {
+      "coverage": 0.2826603325415677,
+      "issued": 119,
+      "matched": 73,
+      "negative_issued": 38,
+      "precision": 0.6134453781512605,
+      "wrong_source": 8
+    },
+    "Force": {
+      "coverage": 0.4005305039787798,
+      "issued": 151,
+      "matched": 73,
+      "negative_issued": 78,
+      "precision": 0.48344370860927155,
+      "wrong_source": 0
+    },
+    "Immune_system": {
+      "coverage": 0.3231441048034934,
+      "issued": 148,
+      "matched": 98,
+      "negative_issued": 49,
+      "precision": 0.6621621621621622,
+      "wrong_source": 1
+    },
+    "Intergovernmental_Panel_on_Climate_Change": {
+      "coverage": 0.21171171171171171,
+      "issued": 47,
+      "matched": 26,
+      "negative_issued": 21,
+      "precision": 0.5531914893617021,
+      "wrong_source": 0
+    },
+    "Islamism": {
+      "coverage": 0.2916666666666667,
+      "issued": 112,
+      "matched": 65,
+      "negative_issued": 46,
+      "precision": 0.5803571428571429,
+      "wrong_source": 1
+    },
+    "Normans": {
+      "coverage": 0.1346153846153846,
+      "issued": 28,
+      "matched": 12,
+      "negative_issued": 15,
+      "precision": 0.42857142857142855,
+      "wrong_source": 1
+    },
+    "Rhine": {
+      "coverage": 0.24497991967871485,
+      "issued": 122,
+      "matched": 82,
+      "negative_issued": 38,
+      "precision": 0.6721311475409836,
+      "wrong_source": 2
+    },
+    "Southern_California": {
+      "coverage": 0.4351851851851852,
+      "issued": 141,
+      "matched": 72,
+      "negative_issued": 65,
+      "precision": 0.5106382978723404,
+      "wrong_source": 4
+    },
+    "University_of_Chicago": {
+      "coverage": 0.22191011235955055,
+      "issued": 79,
+      "matched": 24,
+      "negative_issued": 53,
+      "precision": 0.3037974683544304,
+      "wrong_source": 2
+    },
+    "Yuan_dynasty": {
+      "coverage": 0.08314606741573034,
+      "issued": 37,
+      "matched": 21,
+      "negative_issued": 14,
+      "precision": 0.5675675675675675,
+      "wrong_source": 2
+    }
+  },
+  "counts": {
+    "fit": 5413,
+    "test": 3693,
+    "tune": 2766
+  },
+  "excluded": 1,
+  "fixed_queue": {
+    "fusion_margin": {
+      "coverage": 0.24993230435959923,
+      "issued": 923,
+      "matched": 412,
+      "negative_issued": 439,
+      "precision": 0.4463705308775731,
+      "wrong_source": 72
+    },
+    "logistic": {
+      "coverage": 0.24993230435959923,
+      "issued": 923,
+      "matched": 511,
+      "negative_issued": 391,
+      "precision": 0.5536294691224268,
+      "wrong_source": 21
+    }
+  },
+  "fusion_minus_bm25_top1": {
+    "ci95": [
+      -0.024367520072716257,
+      -0.012313267114109525
+    ],
+    "delta": -0.018759770713913496
+  },
+  "paragraphs": 1204,
+  "policies": {
+    "always": {
+      "coverage": 1.0,
+      "issued": 3693,
+      "matched": 1530,
+      "negative_issued": 1774,
+      "precision": 0.41429731925264013,
+      "threshold": 1.0,
+      "wrong_source": 389
+    },
+    "fusion_margin": {
+      "coverage": 0.33035472515569997,
+      "issued": 1220,
+      "matched": 540,
+      "negative_issued": 585,
+      "precision": 0.4426229508196721,
+      "threshold": 0.02156177156177158,
+      "wrong_source": 95
+    },
+    "logistic": {
+      "coverage": 0.26645004061738425,
+      "issued": 984,
+      "matched": 546,
+      "negative_issued": 417,
+      "precision": 0.5548780487804879,
+      "threshold": 0.4868323913078745,
+      "wrong_source": 21
+    }
+  },
+  "questions": 11873,
+  "retrieval": {
+    "bm25": {
+      "mrr5": 0.8691245440333507,
+      "top1": 0.8160500260552371,
+      "top5": 0.9463262115685253
+    },
+    "fusion": {
+      "mrr5": 0.8583116206357478,
+      "top1": 0.7972902553413236,
+      "top5": 0.9458051068264721
+    },
+    "tfidf": {
+      "mrr5": 0.8441983672051415,
+      "top1": 0.7774882751433038,
+      "top5": 0.9405940594059405
+    }
+  },
+  "test_answerable": 1919,
+  "test_negative": 1774
+}
