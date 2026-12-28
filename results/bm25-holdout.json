@@ -1,0 +1,170 @@
+{
+  "answerable_questions": 7959,
+  "articles": {
+    "Adolescence": 320,
+    "American_Idol": 790,
+    "Anthropology": 378,
+    "Biodiversity": 302,
+    "Black_people": 286,
+    "Chihuahua_(state)": 306,
+    "Detroit": 330,
+    "Digimon": 200,
+    "Dog": 392,
+    "Eritrea": 386,
+    "Estonia": 298,
+    "General_Electric": 158,
+    "Houston": 521,
+    "Humanism": 256,
+    "Immaculate_Conception": 197,
+    "Infrared": 183,
+    "John_von_Neumann": 216,
+    "Law_of_the_United_States": 332,
+    "Lighting": 140,
+    "Modern_history": 448,
+    "Nigeria": 254,
+    "Nonprofit_organization": 235,
+    "Premier_League": 551,
+    "Russian_language": 290,
+    "Samoa": 248,
+    "Samurai": 235,
+    "Software_testing": 216,
+    "Solar_energy": 249,
+    "Southern_Europe": 214,
+    "Space_Race": 173,
+    "Tajikistan": 302,
+    "Tennessee": 232,
+    "Tucson,_Arizona": 370,
+    "United_States_presidential_election,_2004": 257,
+    "Uranium": 385
+  },
+  "data": {
+    "fit_sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+    "fit_source": "https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/eee5fdbf62f8613a7812b03419e6b29617b74fd1/dataset/dev-v2.0.json",
+    "holdout_sha256": "68dcfbb971bd3e96d5b46c7177b16c1a4e7d4bdef19fb204502738552dede002",
+    "holdout_source": "https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/eee5fdbf62f8613a7812b03419e6b29617b74fd1/dataset/train-v2.0.json"
+  },
+  "eligible": 10650,
+  "exact_dev_duplicates_excluded": 0,
+  "fit_questions": 5413,
+  "holdout_questions": 10650,
+  "paragraphs": 1671,
+  "primary_logistic_minus_margin": {
+    "budget_percent": 25,
+    "ci95": [
+      -0.013694067311693717,
+      0.01315332115169113
+    ],
+    "delta": -0.00037565740045075735,
+    "draws": 5000,
+    "usable_draws": 5000
+  },
+  "review": {
+    "10": {
+      "bm25_logistic": {
+        "coverage": 0.1,
+        "issued": 1065,
+        "matched": 817,
+        "negative_issued": 246,
+        "precision": 0.7671361502347418,
+        "wrong_source": 2
+      },
+      "bm25_margin": {
+        "coverage": 0.1,
+        "issued": 1065,
+        "matched": 805,
+        "negative_issued": 260,
+        "precision": 0.755868544600939,
+        "wrong_source": 0
+      },
+      "fusion_logistic": {
+        "coverage": 0.1,
+        "issued": 1065,
+        "matched": 825,
+        "negative_issued": 233,
+        "precision": 0.7746478873239436,
+        "wrong_source": 7
+      },
+      "fusion_margin": {
+        "coverage": 0.1,
+        "issued": 1065,
+        "matched": 602,
+        "negative_issued": 273,
+        "precision": 0.5652582159624413,
+        "wrong_source": 190
+      }
+    },
+    "25": {
+      "bm25_logistic": {
+        "coverage": 0.24995305164319248,
+        "issued": 2662,
+        "matched": 1982,
+        "negative_issued": 651,
+        "precision": 0.7445529676934636,
+        "wrong_source": 29
+      },
+      "bm25_margin": {
+        "coverage": 0.24995305164319248,
+        "issued": 2662,
+        "matched": 1983,
+        "negative_issued": 669,
+        "precision": 0.7449286250939143,
+        "wrong_source": 10
+      },
+      "fusion_logistic": {
+        "coverage": 0.24995305164319248,
+        "issued": 2662,
+        "matched": 1994,
+        "negative_issued": 592,
+        "precision": 0.749060856498873,
+        "wrong_source": 76
+      },
+      "fusion_margin": {
+        "coverage": 0.24995305164319248,
+        "issued": 2662,
+        "matched": 1535,
+        "negative_issued": 672,
+        "precision": 0.5766341096919609,
+        "wrong_source": 455
+      }
+    },
+    "50": {
+      "bm25_logistic": {
+        "coverage": 0.5,
+        "issued": 5325,
+        "matched": 3725,
+        "negative_issued": 1317,
+        "precision": 0.6995305164319249,
+        "wrong_source": 283
+      },
+      "bm25_margin": {
+        "coverage": 0.5,
+        "issued": 5325,
+        "matched": 3810,
+        "negative_issued": 1393,
+        "precision": 0.7154929577464789,
+        "wrong_source": 122
+      },
+      "fusion_logistic": {
+        "coverage": 0.5,
+        "issued": 5325,
+        "matched": 3692,
+        "negative_issued": 1261,
+        "precision": 0.6933333333333334,
+        "wrong_source": 372
+      },
+      "fusion_margin": {
+        "coverage": 0.5,
+        "issued": 5325,
+        "matched": 3096,
+        "negative_issued": 1324,
+        "precision": 0.5814084507042253,
+        "wrong_source": 905
+      }
+    }
+  },
+  "seed": 42,
+  "top1_on_answerable": {
+    "bm25": 0.7320015077271014,
+    "fusion": 0.7188088955898982
+  }
+}
