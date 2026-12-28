@@ -60,3 +60,7 @@ The first run downloads the official file from a pinned GitHub commit and verifi
 The 11,873 questions come from the public development partition. This is a custom split, not an official leaderboard result. SHA-256 ordering of article titles assigns 17 articles to fitting, eight to tuning and ten to testing. One repeated question was removed from fitting after checking case-insensitive, trimmed text overlap. The remaining split is 5,413 / 2,766 / 3,693 questions. Related paraphrases may remain. Documents are indexed together because the search collection is known up front. Only training questions fit the scaler and classifier.
 
 Source: [Rajpurkar, Jia and Liang (2018)](https://aclanthology.org/P18-2124/), [SQuAD v2 dataset card and license](https://huggingface.co/datasets/rajpurkar/squad_v2), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The repository includes aggregate analysis. Raw text stays local. The benchmark uses crowdwritten questions over Wikipedia, so it cannot establish performance on company documents or support tickets.
+
+## Follow-up evaluation
+
+[BM25 review on unseen articles](experiments/bm25-holdout.md) compares four selectors at equal review budgets on a separate 35-article collection. At 25% coverage, the BM25 margin and logistic selector found 1,983 and 1,982 annotated matches, respectively, among 2,662 reviewed citations.
