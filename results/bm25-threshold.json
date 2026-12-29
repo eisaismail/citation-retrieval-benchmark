@@ -1,0 +1,194 @@
+{
+  "batch_at_target": {
+    "annotated_matches_missed": 3414,
+    "coverage": 0.2499219319246383,
+    "fraction_of_top1_matches_reviewed": 0.34996191926884995,
+    "issued": 2401,
+    "matched": 1838,
+    "negative_issued": 556,
+    "precision": 0.7655143690129113,
+    "wrong_source": 7
+  },
+  "data": {
+    "development_sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+    "development_source": "https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/eee5fdbf62f8613a7812b03419e6b29617b74fd1/dataset/dev-v2.0.json",
+    "holdout_sha256": "68dcfbb971bd3e96d5b46c7177b16c1a4e7d4bdef19fb204502738552dede002",
+    "holdout_source": "https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/eee5fdbf62f8613a7812b03419e6b29617b74fd1/dataset/train-v2.0.json"
+  },
+  "fixed_threshold": {
+    "annotated_matches_missed": 3650,
+    "coverage": 0.21775788487561154,
+    "fraction_of_top1_matches_reviewed": 0.30502665651180505,
+    "issued": 2092,
+    "matched": 1602,
+    "negative_issued": 485,
+    "precision": 0.765774378585086,
+    "wrong_source": 5
+  },
+  "holdout": {
+    "answerable_questions": 6972,
+    "articles": {
+      "Arena_Football_League": {
+        "issued": 52,
+        "questions": 262
+      },
+      "Beer": {
+        "issued": 107,
+        "questions": 339
+      },
+      "Botany": {
+        "issued": 13,
+        "questions": 233
+      },
+      "Canon_law": {
+        "issued": 35,
+        "questions": 195
+      },
+      "Carnival": {
+        "issued": 78,
+        "questions": 259
+      },
+      "Chinese_characters": {
+        "issued": 33,
+        "questions": 168
+      },
+      "Classical_music": {
+        "issued": 125,
+        "questions": 313
+      },
+      "Communications_in_Somalia": {
+        "issued": 49,
+        "questions": 235
+      },
+      "Crimean_War": {
+        "issued": 63,
+        "questions": 286
+      },
+      "Cubism": {
+        "issued": 46,
+        "questions": 294
+      },
+      "East_India_Company": {
+        "issued": 84,
+        "questions": 307
+      },
+      "Empiricism": {
+        "issued": 36,
+        "questions": 242
+      },
+      "Flowering_plant": {
+        "issued": 81,
+        "questions": 232
+      },
+      "Grape": {
+        "issued": 13,
+        "questions": 48
+      },
+      "Hard_rock": {
+        "issued": 38,
+        "questions": 249
+      },
+      "Heian_period": {
+        "issued": 24,
+        "questions": 205
+      },
+      "Hydrogen": {
+        "issued": 38,
+        "questions": 174
+      },
+      "Insect": {
+        "issued": 68,
+        "questions": 343
+      },
+      "Iran": {
+        "issued": 111,
+        "questions": 282
+      },
+      "Kievan_Rus%27": {
+        "issued": 33,
+        "questions": 317
+      },
+      "Korean_War": {
+        "issued": 41,
+        "questions": 348
+      },
+      "Mary_(mother_of_Jesus)": {
+        "issued": 103,
+        "questions": 366
+      },
+      "Miami": {
+        "issued": 78,
+        "questions": 436
+      },
+      "Molotov%E2%80%93Ribbentrop_Pact": {
+        "issued": 19,
+        "questions": 371
+      },
+      "Philadelphia": {
+        "issued": 18,
+        "questions": 239
+      },
+      "Plymouth": {
+        "issued": 71,
+        "questions": 367
+      },
+      "Poultry": {
+        "issued": 32,
+        "questions": 310
+      },
+      "Royal_assent": {
+        "issued": 80,
+        "questions": 335
+      },
+      "Saint_Helena": {
+        "issued": 94,
+        "questions": 313
+      },
+      "Santa_Monica,_California": {
+        "issued": 67,
+        "questions": 220
+      },
+      "Sino-Tibetan_relations_during_the_Ming_dynasty": {
+        "issued": 66,
+        "questions": 291
+      },
+      "Swaziland": {
+        "issued": 47,
+        "questions": 231
+      },
+      "Switzerland": {
+        "issued": 161,
+        "questions": 353
+      },
+      "To_Kill_a_Mockingbird": {
+        "issued": 34,
+        "questions": 228
+      },
+      "Transistor": {
+        "issued": 54,
+        "questions": 216
+      }
+    },
+    "eligible": 9607,
+    "exact_overlaps_excluded": 1,
+    "paragraphs": 1601,
+    "questions": 9607,
+    "top1_annotated_matches": 5252
+  },
+  "primary_coverage_drift": {
+    "ci95": [
+      -0.06693212719545474,
+      0.003569067182316242
+    ],
+    "delta": -0.03224211512438846,
+    "draws": 5000,
+    "seed": 42,
+    "target": 0.25
+  },
+  "tuning": {
+    "cutoff": 11.63775218762068,
+    "eligible": 2766,
+    "issued": 692,
+    "questions": 2766
+  }
+}

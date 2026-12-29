@@ -64,3 +64,7 @@ Source: [Rajpurkar, Jia and Liang (2018)](https://aclanthology.org/P18-2124/), [
 ## Follow-up evaluation
 
 [BM25 review on unseen articles](experiments/bm25-holdout.md) compares four selectors at equal review budgets on a separate 35-article collection. At 25% coverage, the BM25 margin and logistic selector found 1,983 and 1,982 annotated matches, respectively, among 2,662 reviewed citations.
+
+The [BM25 threshold experiment](experiments/bm25-threshold.md) checks whether
+a cutoff set on development articles preserves review workload on a second
+grouped SQuAD holdout.
